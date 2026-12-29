@@ -1,0 +1,159 @@
+🧮 Advanced Calculator
+
+A menu-driven Advanced Calculator built using C++. This project aims to perform basic arithmetic, advanced mathematical calculations, trigonometric operations and number-related operations through a simple and interactive console interface.
+
+🚀 Features
+
+1. Basic Operations
+
+Addition
+
+Subtraction
+
+Multiplication
+
+Division
+
+Modulus
+
+Power
+
+2. Advanced Mathematics
+
+Factorial
+
+Square Root
+
+Cube Root
+
+Logarithm
+
+Natural Logarithm
+
+Exponential
+
+Absolute Value
+
+Reciprocal
+
+Round
+
+Percentage
+
+Percentage Increase and Decrease
+
+GCD and LCM
+
+3. Trigonometry
+
+Sine
+
+Cosine
+
+Tangent
+
+Inverse Sine
+
+Inverse Cosine
+
+Inverse Tangent
+
+Hyperbolic Sine
+
+Hyperbolic Cosine
+
+Hyperbolic Tangent
+
+4. Number Operations
+
+Prime Number Check
+
+Even or Odd Check
+
+Fibonacci Series
+
+Sum of Digits
+
+Reverse a Number
+
+Palindrome Number Check
+
+Count Digits
+
+Armstrong Number Check
+
+Find Divisors
+
+Prime Factorisation
+
+🛠️ Technologies Used
+
+Programming Language: C++
+
+Compiler: GCC (g++)
+
+Standard: C++17
+
+IDE: Visual Studio Code
+
+💻 How to Run
+
+Clone this repository:
+
+git clone YOUR_REPOSITORY_URL
+
+Open the project folder in Visual Studio Code.
+
+Compile the program:
+
+g++ -std=c++17 calculator.cpp -o calculator
+
+Run the program:
+
+Windows:
+
+calculator.exe
+
+Linux/macOS:
+
+./calculator
+
+📂 Project Structure
+
+Calculator/
+│
+├── calculator.cpp
+├── README.md
+└── screenshots/
+
+🎯 Project Goals
+
+Strengthen C++ programming fundamentals.
+
+Practise functions, loops and conditional statements.
+
+Improve logical thinking and problem-solving skills.
+
+Build a practical project using C++.
+
+Learn Git and GitHub project management.
+
+🔮 Future Improvements
+
+Add calculation history.
+
+Implement memory functions.
+
+Improve input validation and error handling.
+
+Add a better user interface.
+
+Organise the project into multiple source and header files.
+
+👨‍💻 Author
+
+L. Bhargava Srinivasa Ganesh
+
+CSE Student | C++ Programmer | Aspiring Software Engineer
+
+⭐ If you find this project interesting, consider giving it a star!
