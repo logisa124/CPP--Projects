@@ -22,14 +22,14 @@ void basicmenu() {
      if(choice >= 1 && choice <= 4) {
        if(choice == 1) {
        double num , sum = 0;
-       char ch;
+       string input;
 
        cout << "Enter the numbers (enter = to stop):\n ";
 
        while(cin >> num) {
          sum += num;
-         if(cin.peek() == '=') {
-            cin >> ch;
+         if(input = "=") {
+            cin >> input;
             break;
         }
        }
@@ -462,6 +462,7 @@ void numbermenu() {
          else {
            cout << num << " is not a Prime Number\n";
          }
+        }
           
         else if(choice == 2) {
             int num;
@@ -553,13 +554,16 @@ void numbermenu() {
             return;
         }
         cout << "Prime Factors: ";
-        for(int i = 2; i <= num; i++) {
+        for(int i = 2; i <= num / i; i++) {
         while(num % i == 0) {
             cout << i << " ";
             num /= i;
           }
-      }
-      cout << endl;
+        }
+          if(num > 1) {
+           cout << num;
+          }
+         cout << endl;
         }
           
         else if(choice == 8) {
