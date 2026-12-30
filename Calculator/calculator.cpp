@@ -19,28 +19,99 @@ void basicmenu() {
       cout << "\nEnter your choice: ";
       cin >> choice;
 
-     if(choice == 1) {
-          cout << "Addition is selected\n";
-     }
-     else if(choice == 2) {
-          cout << "Subtraction is selected\n";
-      }
+     if(choice >= 1 && choice <= 4) {
+       if(choice == 1) {
+       double num , sum = 0;
+       char ch;
+
+       cout << "Enter the numbers (enter = to stop):\n ";
+
+       while(cin >> num) {
+         sum += num;
+         if(cin.peek() == '=') {
+            cin >> ch;
+            break;
+        }
+       }
+       cout << "Result is " << sum << endl;
+       }
+
+        else if(choice == 2) {
+        double num , sub = 0;
+        chat ch;
+
+        cout << "Enter the numbers (enter = to stop): \n ";
+
+        cin >> sub;
+         
+        while(cin >> num) {
+        sub -= num;
+
+        if(cin.peek() == '=') {
+            cin >> ch;
+            break;
+        }
+        }
+        cout << "Result = " << sub << endl;
+       }
 
         else if(choice == 3) {
-          cout << "Multiplication is selected\n";
-      }
+          double num , mul = 1;
+          char ch;
+
+        cout << "Enter the numbers (enter = to stop): \n";
+
+        while(cin >> num) {
+          mul *= num;
+        if(cin.peek() == '=') {
+            cin >> ch;
+            break;
+        }
+        }
+        cout << "Result" << mul << endl;
+        }
 
         else if(choice == 4) {
-          cout << "Division is selected\n";
-      }
+          double num , div;
+          char ch;
+          
+          cout << "Enter the numbers (enter = to stop): \n";
+
+          while(cin >> num) {
+            if(num == 0) {
+              cout << "Division by zero is not allowed!\n";
+            return;
+            }
+              div /= num;
+            if(cin.peek() == '=') {
+            cin >> ch;
+            break;
+            }
+          }
+          cout << "Result = " << div << endl;
+        }
+     }
 
         else if(choice == 5) {
-          cout << "Modulus is selected\n";
-      }
+          long long a, b;
+          cout << "Enter two integers: ";
+          cin >> a >> b;
+
+          if(b == 0) {
+           cout << "Modulus by zero is not allowed!\n";
+          }
+         else {
+          cout << "Result = " << a % b << endl;
+         }
+       }
 
         else if(choice == 6) {
-          cout << "Power is selected\n";
-      }
+          double a, b;
+          cout << "Enter base and exponent in order: ";
+          cin >> a >> b;
+
+         cout << "Result = " << pow(a, b) << endl;
+        }
 
         else if(choice == 7) {
           cout << "Returning to Main Menu\n";
@@ -82,59 +153,163 @@ void advancemenu() {
       cin >> choice;
 
      if(choice == 1) {
-            cout << "Factorial is selected\n";
+         int num;
+         unsigned long long fact = 1;
+
+         cout << "Enter a number: ";
+         cin >> num;
+
+        if(num < 0 || num > 20) {
+        cout << "Enter a number between 0 and 20!\n";
+        return;
+        }
+        for(int i = 1; i <= num; i++) {
+           fact *= i;
+        }
+          cout << "Factorial = " << fact << endl;
         }
 
         else if(choice == 2) {
-            cout << "Square Root is selected\n";
+            double num;
+
+        cout << "Enter a number: ";
+        cin >> num;
+        if(num < 0) {
+            cout << "Square root of a negative number is not real!\n";
+        }
+        else {
+            cout << "Square Root = " << sqrt(num) << endl;
+        }
         }
 
         else if(choice == 3) {
-            cout << "Cube Root is selected\n";
+        double num;
+         cout << "Enter a number: ";
+        cin >> num;
+        cout << "Cube Root = " << cbrt(num) << endl;
         }
 
         else if(choice == 4) {
-            cout << "Logarithm is selected\n";
+            double num;
+
+        cout << "Enter a number: ";
+        cin >> num;
+
+        if(num <= 0) {
+        cout << "Logarithm is defined only for positive numbers!\n";
+       }
+        else {
+        cout << "Logarithm = " << log10(num) << endl;
+        }
         }
 
         else if(choice == 5) {
-            cout << "Natural Logarithm is selected\n";
+        double num;
+        cout << "Enter a number: ";
+        cin >> num;
+        if(num <= 0) {
+           cout << "Natural logarithm is defined only for positive numbers!\n";
+         }
+        else {
+           cout << "Natural Logarithm = " << log(num) << endl;
+        }
         }
 
         else if(choice == 6) {
-            cout << "Exponential is selected\n";
+        double num;
+        cout << "Enter a number: ";
+        cin >> num;
+        cout << "Exponential = " << exp(num) << endl;
         }
 
         else if(choice == 7) {
-            cout << "Absolute Value is selected\n";
+            double num;
+        cout << "Enter a number: ";
+        cin >> num;
+        cout << "Absolute Value = " << abs(num) << endl;
         }
 
         else if(choice == 8) {
-            cout << "Reciprocal is selected\n";
+            double num;
+        cout << "Enter a number: ";
+        cin >> num;
+        if(num == 0) {
+         cout << "Reciprocal of zero is not defined!\n";
+        }
+        else {
+         cout << "Reciprocal = " << 1.0 / num << endl;
+        }
         }
 
         else if(choice == 9) {
-            cout << "Round is selected\n";
+          double num;
+        cout << "Enter a number: ";
+        cin >> num;
+        cout << "Rounded Value = " << round(num) << endl;
         }
 
         else if(choice == 10) {
-            cout << "Percentage is selected\n";
+            double num, per;
+        cout << "Enter the value: ";
+        cin >> num;
+        cout << "Enter the percentage: ";
+        cin >> per;
+        cout << "Result = " << (num * per) / 100 << endl;
         }
 
         else if(choice == 11) {
-            cout << "Percentage Increase is selected\n";
+            double num, per;
+       cout << "Enter the original value: ";
+       cin >> num;
+       cout << "Enter the percentage increase: ";
+       cin >> per;
+        double result = num + (num * per) / 100;
+        cout << "New Value = " << result << endl;
         }
 
         else if(choice == 12) {
-            cout << "Percentage Decrease is selected\n";
+            double num, per;
+        cout << "Enter the original value: ";
+        cin >> num;
+        cout << "Enter the percentage decrease: ";
+        cin >> per;
+         double result = num - (num * per) / 100;
+        cout << "New Value = " << result << endl;
         }
 
         else if(choice == 13) {
-            cout << "GCD is selected\n";
+            long long a, b;
+        cout << "Enter two integers: ";
+        cin >> a >> b;
+        a = abs(a);
+        b = abs(b);
+        while(b != 0) {
+        long long temp = b;
+        b = a % b;
+        a = temp;
+        }
+        cout << "GCD = " << a << endl;
         }
 
         else if(choice == 14) {
-            cout << "LCM is selected\n";
+            long long a, b;
+        cout << "Enter two integers: ";
+        cin >> a >> b;
+        long long x = abs(a);
+        long long y = abs(b);
+       long long p = x;
+       long long q = y;
+       while(q != 0) { 
+        long long temp = q;
+        q = p % q;
+        p = temp;
+      }
+      if(x == 0 || y == 0) {
+        cout << "LCM = 0\n";
+      }
+     else {
+        cout << "LCM = " << (x / p) * y << endl;
+     }
         }
 
         else if(choice == 15) {
