@@ -14,7 +14,7 @@ void basicmenu() {
       cout << "4. Division\n";
       cout << "5. Modulus\n";
       cout << "6. Power\n";
-      cout << "7. Back to Main Menu\n" 
+      cout << "7. Back to Main Menu\n"; 
 
       cout << "\nEnter your choice: ";
       cin >> choice;
@@ -487,7 +487,7 @@ void mainmenu() {
         }
 
         else if(choice == 2) {
-            advancedmenu();
+            advancemenu();
         }
 
         else if(choice == 3) {
