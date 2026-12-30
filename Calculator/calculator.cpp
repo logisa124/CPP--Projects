@@ -76,11 +76,12 @@ void basicmenu() {
           char ch;
           
           cout << "Enter the numbers (enter = to stop): \n";
+          cin >> div;
 
           while(cin >> num) {
             if(num == 0) {
               cout << "Division by zero is not allowed!\n";
-            return;
+            break;
             }
               div /= num;
             if(cin.peek() == '=') {
@@ -90,7 +91,6 @@ void basicmenu() {
           }
           cout << "Result = " << div << endl;
         }
-     }
 
         else if(choice == 5) {
           long long a, b;
@@ -321,7 +321,7 @@ void advancemenu() {
         }
 
     }
-    while(choice != 17);
+    while(choice != 15);
 }
 
 
@@ -416,7 +416,7 @@ void trigmenu() {
         }
 
     } 
-      while(choice != 10);
+      while(choice != 7);
 }
 
 
@@ -449,7 +449,7 @@ void numbermenu() {
           prime = false;
           }
        else {
-        for(int i = 2; i * i <= num; i++) {
+        for(int i = 2; i <= num / i; i++) {
              if(num % i == 0) {
                  prime = false;
                  break;
@@ -488,10 +488,12 @@ void numbermenu() {
       cout << "Fibonacci Series: ";
       for(int i = 1; i <= n; i++) {
         cout << a << " ";
+        if(i < n) {
         c = a + b;
         a = b;
         b = c;
        }
+      }
         cout << endl;
         }
       
@@ -568,7 +570,7 @@ void numbermenu() {
         }
 
     } 
-      while(choice != 11);
+      while(choice != 8);
 } 
 
 
