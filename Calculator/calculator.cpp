@@ -1,4 +1,4 @@
-#inclde <bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
 
 void basicmenu() {
@@ -38,7 +38,7 @@ void basicmenu() {
 
         else if(choice == 2) {
         double num , sub = 0;
-        chat ch;
+        char ch;
 
         cout << "Enter the numbers (enter = to stop): \n ";
 
