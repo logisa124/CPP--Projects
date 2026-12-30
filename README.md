@@ -58,12 +58,6 @@ Inverse Cosine
 
 Inverse Tangent
 
-Hyperbolic Sine
-
-Hyperbolic Cosine
-
-Hyperbolic Tangent
-
 4. Number Operations
 
 Prime Number Check
@@ -75,12 +69,6 @@ Fibonacci Series
 Sum of Digits
 
 Reverse a Number
-
-Palindrome Number Check
-
-Count Digits
-
-Armstrong Number Check
 
 Find Divisors
 
