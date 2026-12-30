@@ -27,11 +27,11 @@ void basicmenu() {
        cout << "Enter the numbers (enter = to stop):\n ";
 
        while(cin >> num) {
-         sum += num;
          if(input = "=") {
-            cin >> input;
             break;
         }
+         num = stod(input);
+         sum += num;
        }
        cout << "Result is " << sum << endl;
        }
