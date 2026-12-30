@@ -6,7 +6,7 @@ void basicmenu() {
   int choice;
 
   do {
-      cout << "\n============= BASIC ARITHMETIC =============\N";
+      cout << "\n============= BASIC ARITHMETIC =============\n";
 
       cout << "1. Addition\n";
       cout << "2. Subtraction\n";
@@ -339,51 +339,75 @@ void trigmenu() {
         cout << "4. Inverse Sine\n";
         cout << "5. Inverse Cosine\n";
         cout << "6. Inverse Tangent\n";
-        cout << "7. Hyperbolic Sine\n";
-        cout << "8. Hyperbolic Cosine\n";
-        cout << "9. Hyperbolic Tangent\n";
-        cout << "10. Back to Main Menu\n";
+        cout << "7. Back to Main Menu\n";
 
         cout << "\nEnter your choice: ";
         cin >> choice;
-
+        double pi = acos(-1.0);
         if(choice == 1) {
-            cout << "Sine is selected\n";
+            double num;
+        cout << "Enter angle in degrees: ";
+        cin >> num;
+        double rad = num * acos(-1.0) / 180.0;
+        cout << "Sine = " << sin(rad) << endl;
         }
 
         else if(choice == 2) {
-            cout << "Cosine is selected\n";
+          double num;
+        cout << "Enter angle in degrees: ";
+        cin >> num;
+        double rad = num * acos(-1.0) / 180.0;
+        cout << "Cosine = " << cos(rad) << endl;  
         }
 
         else if(choice == 3) {
-            cout << "Tangent is selected\n";
+            double num;
+        cout << "Enter angle in degrees: ";
+        cin >> num;
+        double rad = num * acos(-1.0) / 180.0;
+        if(abs(cos(rad)) < 1e-12) {
+          cout << "Tangent is undefined!\n";
+        }
+        else {
+          cout << "Tangent = " << tan(rad) << endl;
+        }
         }
 
         else if(choice == 4) {
-            cout << "Inverse Sine is selected\n";
+            double num;
+        cout << "Enter a number (-1 to 1): ";
+        cin >> num;
+        if(num < -1 || num > 1) {
+          cout << "Invalid input!\n";
+        }
+        else {
+         double result = asin(num) * 180.0 / acos(-1.0);
+          cout << "Inverse Sine = " << result << " degrees\n";
+        }
         }
 
         else if(choice == 5) {
-            cout << "Inverse Cosine is selected\n";
+            double num;
+        cout << "Enter a number (-1 to 1): ";
+        cin >> num;
+        if(num < -1 || num > 1) {
+        cout << "Invalid input!\n";
+        }
+        else {
+        double result = acos(num) * 180.0 / acos(-1.0);
+        cout << "Inverse Cosine = " << result << " degrees\n";
+        }
         }
 
         else if(choice == 6) {
-            cout << "Inverse Tangent is selected\n";
+            double num;
+        cout << "Enter a number: ";
+        cin >> num;
+        double result = atan(num) * 180.0 / acos(-1.0);
+        cout << "Inverse Tangent = " << result << " degrees\n";
         }
 
         else if(choice == 7) {
-            cout << "Hyperbolic Sine is selected\n";
-        }
-
-        else if(choice == 8) {
-            cout << "Hyperbolic Cosine is selected\n";
-        }
-
-        else if(choice == 9) {
-            cout << "Hyperbolic Tangent is selected\n";
-        }
-
-        else if(choice == 10) {
             cout << "Returning to Main Menu\n";
         }
 
@@ -409,47 +433,134 @@ void numbermenu() {
         cout << "3. Fibonacci Sequence\n";
         cout << "4. Digit Sum\n";
         cout << "5. Reverse Number\n";
-        cout << "6. Palindrome Check\n";
-        cout << "7. Count Digits\n";
-        cout << "8. Armstrong Check\n";
-        cout << "9. Find Divisors\n";
-        cout << "10. Prime Factorisation\n";
-        cout << "11. Back to Main Menu\n";
+        cout << "6. Find Divisors\n";
+        cout << "7. Prime Factorisation\n";
+        cout << "8. Back to Main Menu\n";
 
         cout << "\nEnter your choice: ";
         cin >> choice;
-
-    if(choice == 1) {
-            cout << "Prime Number Check selected\n";
-        }
+      
+        if(choice == 1) {
+            int num;
+            bool prime = true;
+           cout << "Enter a number: ";
+           cin >> num;
+          if(num <= 1) {
+          prime = false;
+          }
+       else {
+        for(int i = 2; i * i <= num; i++) {
+             if(num % i == 0) {
+                 prime = false;
+                 break;
+             }
+         }
+         }
+          if(prime) {
+           cout << num << " is a Prime Number\n";
+         }
+         else {
+           cout << num << " is not a Prime Number\n";
+         }
+          
         else if(choice == 2) {
-            cout << "Even or Odd Check selected\n";
+            int num;
+        cout << "Enter a number: ";
+        cin >> num;
+        if(num % 2 == 0) {
+          cout << num << " is Even\n";
         }
+        else {
+        cout << num << " is Odd\n";
+        }
+        }
+    }
+          
         else if(choice == 3) {
-            cout << "Fibonacci Series selected\n";
+            int n;
+       unsigned long long a = 0, b = 1, c;
+       cout << "Enter number of terms: ";
+       cin >> n;
+       if(n <= 0 || n > 94) {
+        cout << "Enter terms between 1 and 94!\n";
+        return;
         }
+      cout << "Fibonacci Series: ";
+      for(int i = 1; i <= n; i++) {
+        cout << a << " ";
+        c = a + b;
+        a = b;
+        b = c;
+       }
+        cout << endl;
+        }
+      
         else if(choice == 4) {
-            cout << "Sum of Digits selected\n";
+            long long num, sum = 0;
+            cout << "Enter a number: ";
+            cin >> num;
+            num = abs(num);
+        while(num > 0) {
+        int digit = num % 10;
+        sum += digit;
+        num /= 10;
         }
+        cout << "Sum of Digits = " << sum << endl;
+        }
+          
         else if(choice == 5) {
-            cout << "Reverse a Number selected\n";
+            long long num, rev = 0;
+    cout << "Enter a number: ";
+    cin >> num;
+    long long temp = abs(num);
+    while(temp > 0) {
+        int digit = temp % 10;
+
+        rev = rev * 10 + digit;
+
+        temp /= 10;
+      }
+    if(num < 0) {
+        rev = -rev;
+     }
+    cout << "Reverse = " << rev << endl;
         }
         else if(choice == 6) {
-            cout << "Palindrome Number Check selected\n";
+            int num;
+        cout << "Enter a positive number: ";
+        cin >> num;
+        if(num <= 0) {
+           cout << "Enter a positive integer!\n";
+           return;
         }
+       cout << "Divisors are: ";
+      for(int i = 1; i <= num; i++) {
+        if(num % i == 0) {
+            cout << i << " ";
+          }
+        }
+       cout << endl;
+        }
+          
         else if(choice == 7) {
-            cout << "Count Digits selected\n";
+            int num;
+         cout << "Enter a positive number: ";
+         cin >> num;
+         if(num <= 0) {
+            cout << "Enter a positive integer!\n";
+            return;
         }
+        cout << "Prime Factors: ";
+        for(int i = 2; i <= num; i++) {
+        while(num % i == 0) {
+            cout << i << " ";
+            num /= i;
+          }
+      }
+      cout << endl;
+        }
+          
         else if(choice == 8) {
-            cout << "Armstrong Number Check selected\n";
-        }
-        else if(choice == 9) {
-            cout << "Find Divisors selected\n";
-        }
-        else if(choice == 10) {
-            cout << "Prime Factorisation selected\n";
-        }
-        else if(choice == 11) {
             cout << "Returning to Main Menu\n";
         }
         else {
