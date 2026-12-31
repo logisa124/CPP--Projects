@@ -590,7 +590,7 @@ void mainmenu() {
 
     do {
 
-        cout << "\n==========================================\n";
+        cout << "\n============================================\n";
         cout << "            ADVANCED C++ CALCULATOR\n";
         cout << "============================================\n";
 
@@ -599,7 +599,6 @@ void mainmenu() {
         cout << "3. Trigonometry\n";
         cout << "4. Number Operations\n";
         cout << "5. Exit\n";
-
         cout << "\nEnter your choice: ";
         cin >> choice;
 
