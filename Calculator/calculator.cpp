@@ -345,12 +345,11 @@ void trigmenu() {
 
         cout << "\nEnter your choice: ";
         cin >> choice;
-        double pi = acos(-1.0);
         if(choice == 1) {
             double num;
         cout << "Enter angle in degrees: ";
         cin >> num;
-        double rad = num * acos(-1.0) / 180.0;
+        double rad = num * pi / 180.0;
         cout << "Sine = " << sin(rad) << endl;
         }
 
@@ -358,7 +357,7 @@ void trigmenu() {
           double num;
         cout << "Enter angle in degrees: ";
         cin >> num;
-        double rad = num * acos(-1.0) / 180.0;
+        double rad = num * pi / 180.0;
         cout << "Cosine = " << cos(rad) << endl;  
         }
 
@@ -366,7 +365,7 @@ void trigmenu() {
             double num;
         cout << "Enter angle in degrees: ";
         cin >> num;
-        double rad = num * acos(-1.0) / 180.0;
+        double rad = num * pi / 180.0;
         if(abs(cos(rad)) < 1e-12) {
           cout << "Tangent is undefined!\n";
         }
@@ -383,7 +382,7 @@ void trigmenu() {
           cout << "Invalid input!\n";
         }
         else {
-         double result = asin(num) * 180.0 / acos(-1.0);
+         double result = asin(num) * 180.0 / pi;
           cout << "Inverse Sine = " << result << " degrees\n";
         }
         }
@@ -396,7 +395,7 @@ void trigmenu() {
         cout << "Invalid input!\n";
         }
         else {
-        double result = acos(num) * 180.0 / acos(-1.0);
+        double result = acos(num) * 180.0 / pi;
         cout << "Inverse Cosine = " << result << " degrees\n";
         }
         }
@@ -405,7 +404,7 @@ void trigmenu() {
             double num;
         cout << "Enter a number: ";
         cin >> num;
-        double result = atan(num) * 180.0 / acos(-1.0);
+        double result = atan(num) * 180.0 / pi;
         cout << "Inverse Tangent = " << result << " degrees\n";
         }
 
