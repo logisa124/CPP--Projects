@@ -19,7 +19,7 @@ void basicmenu() {
       cout << "\nEnter your choice: ";
       cin >> choice;
 
-     if(choice >= 1 && choice <= 4) {
+     if(choice >= 1 && choice <= 6) {
        if(choice == 1) {
        double num , sum = 0;
        string input;
@@ -27,7 +27,7 @@ void basicmenu() {
        cout << "Enter the numbers (enter = to stop):\n ";
 
        while(cin >> input) {
-         if(input = "=") {
+         if(input == "=") {
             break;
         }
          num = stod(input);
@@ -108,6 +108,7 @@ void basicmenu() {
 
          cout << "Result = " << pow(a, b) << endl;
         }
+     }
 
         else if(choice == 7) {
           cout << "Returning to Main Menu\n";
@@ -158,8 +159,10 @@ void advancemenu() {
         if(num < 0 || num > 20) {
         cout << "Enter a number between 0 and 20!\n";
         }
+        else {
         for(int i = 1; i <= num; i++) {
            fact *= i;
+        }
         }
           cout << "Factorial = " << fact << endl;
         }
@@ -470,7 +473,6 @@ void numbermenu() {
         cout << num << " is Odd\n";
         }
         }
-    }
           
         else if(choice == 3) {
             int n;
@@ -480,6 +482,7 @@ void numbermenu() {
        if(n <= 0 || n > 94) {
         cout << "Enter terms between 1 and 94!\n";
         }
+      else{
       cout << "Fibonacci Series: ";
       for(int i = 1; i <= n; i++) {
         cout << a << " ";
@@ -529,6 +532,7 @@ void numbermenu() {
         if(num <= 0) {
            cout << "Enter a positive integer!\n";
         }
+        else{
        cout << "Divisors are: ";
       for(int i = 1; i <= num; i++) {
         if(num % i == 0) {
@@ -545,6 +549,7 @@ void numbermenu() {
          if(num <= 0) {
             cout << "Enter a positive integer!\n";
         }
+        else{
         cout << "Prime Factors: ";
         for(int i = 2; i <= num / i; i++) {
         while(num % i == 0) {
