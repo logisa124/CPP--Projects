@@ -345,6 +345,9 @@ void trigmenu() {
 
         cout << "\nEnter your choice: ";
         cin >> choice;
+
+        double pi = acos(-1.0);
+      
         if(choice == 1) {
             double num;
         cout << "Enter angle in degrees: ";
