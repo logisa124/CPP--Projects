@@ -151,17 +151,3 @@ L. Bhargava Srinivasa Ganesh
 CSE Student | C++ Programmer | Aspiring Software Engineer
 
 ⭐ If you find this project interesting, consider giving it a star!
-
-## Screenshots
-
-### Basic Arithmetic
-![Basic Menu](screenshots/basic-menu.png)
-
-### Advanced Mathematics
-![Advanced Menu](screenshots/advanced-menu.png)
-
-### Trigonometry
-![Trigonometry Menu](screenshots/trigonometry-menu.png)
-
-### Number Operations
-![Number Operations](screenshots/numberoperations-menu.png)
