@@ -165,6 +165,7 @@ void advancemenu() {
            }
           cout << "Factorial = " << fact << endl;
         }
+     }
 
         else if(choice == 2) {
             double num;
