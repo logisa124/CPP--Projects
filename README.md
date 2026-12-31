@@ -40,7 +40,9 @@ Round
 
 Percentage
 
-Percentage Increase and Decrease
+Percentage Increase
+
+Percentage Decrease
 
 GCD and LCM
 
@@ -88,7 +90,7 @@ IDE: Visual Studio Code
 
 Clone this repository:
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/logisa124/CPP--Projects.git
 
 Open the project folder in Visual Studio Code.
 
