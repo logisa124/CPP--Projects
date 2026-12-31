@@ -26,7 +26,7 @@ void basicmenu() {
 
        cout << "Enter the numbers (enter = to stop):\n ";
 
-       while(cin >> num) {
+       while(cin >> input) {
          if(input = "=") {
             break;
         }
@@ -38,58 +38,54 @@ void basicmenu() {
 
         else if(choice == 2) {
         double num , sub = 0;
-        char ch;
+        string input;
 
         cout << "Enter the numbers (enter = to stop): \n ";
 
         cin >> sub;
          
-        while(cin >> num) {
-        sub -= num;
-
-        if(cin.peek() == '=') {
-            cin >> ch;
-            break;
+        while(cin >> input) {
+        if(input == "=") {
+          break;
         }
+
+        num = stod(input);
+          sub -= num;
         }
         cout << "Result = " << sub << endl;
        }
 
         else if(choice == 3) {
           double num , mul = 1;
-          char ch;
-
-        cout << "Enter the numbers (enter = to stop): \n";
-
-        while(cin >> num) {
-          mul *= num;
-        if(cin.peek() == '=') {
-            cin >> ch;
-            break;
-        }
-        }
-        cout << "Result" << mul << endl;
-        }
+          string input;
+         cout << "Enter the numbers (enter = to stop): \n";
+         while(cin >> input) {
+           if(input == "=") {
+           break;
+           }
+           num = stod(input);
+           mul *= num;
+           }
+          cout << "Result" << mul << endl;
+          }
 
         else if(choice == 4) {
-          double num , div;
-          char ch;
-          
-          cout << "Enter the numbers (enter = to stop): \n";
-          cin >> div;
-
-          while(cin >> num) {
-            if(num == 0) {
-              cout << "Division by zero is not allowed!\n";
-            break;
-            }
-              div /= num;
-            if(cin.peek() == '=') {
-            cin >> ch;
-            break;
-            }
-          }
-          cout << "Result = " << div << endl;
+          double num, div;
+       string input;
+       cout << "Enter numbers (enter = to stop):\n";
+       cin >> div;
+       while(cin >> input) {
+      if(input == "=") {
+        break;
+      }
+       num = stod(input);
+      if(num == 0) {
+         cout << "Division by zero is not allowed!\n";
+         break;
+       }
+       div /= num;
+       }
+      cout << "Result = " << div << endl;
         }
 
         else if(choice == 5) {
@@ -161,7 +157,6 @@ void advancemenu() {
 
         if(num < 0 || num > 20) {
         cout << "Enter a number between 0 and 20!\n";
-        return;
         }
         for(int i = 1; i <= num; i++) {
            fact *= i;
@@ -484,7 +479,6 @@ void numbermenu() {
        cin >> n;
        if(n <= 0 || n > 94) {
         cout << "Enter terms between 1 and 94!\n";
-        return;
         }
       cout << "Fibonacci Series: ";
       for(int i = 1; i <= n; i++) {
@@ -534,7 +528,6 @@ void numbermenu() {
         cin >> num;
         if(num <= 0) {
            cout << "Enter a positive integer!\n";
-           return;
         }
        cout << "Divisors are: ";
       for(int i = 1; i <= num; i++) {
@@ -551,7 +544,6 @@ void numbermenu() {
          cin >> num;
          if(num <= 0) {
             cout << "Enter a positive integer!\n";
-            return;
         }
         cout << "Prime Factors: ";
         for(int i = 2; i <= num / i; i++) {
