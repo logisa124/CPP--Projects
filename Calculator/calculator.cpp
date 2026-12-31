@@ -33,7 +33,7 @@ void basicmenu() {
          num = stod(input);
          sum += num;
        }
-       cout << "Result is " << sum << endl;
+       cout << "Result = " << sum << endl;
        }
 
         else if(choice == 2) {
@@ -66,7 +66,7 @@ void basicmenu() {
            num = stod(input);
            mul *= num;
            }
-          cout << "Result" << mul << endl;
+          cout << "Result = " << mul << endl;
           }
 
         else if(choice == 4) {
@@ -157,13 +157,12 @@ void advancemenu() {
          cin >> num;
 
         if(num < 0 || num > 20) {
-        cout << "Enter a number between 0 and 20!\n";
+          cout << "Enter a number between 0 and 20!\n";
         }
         else {
-        for(int i = 1; i <= num; i++) {
-           fact *= i;
-        }
-        }
+            for(int i = 1; i <= num; i++) {
+             fact *= i;
+           }
           cout << "Factorial = " << fact << endl;
         }
 
@@ -494,6 +493,7 @@ void numbermenu() {
       }
         cout << endl;
         }
+        }
       
         else if(choice == 4) {
             long long num, sum = 0;
@@ -541,6 +541,7 @@ void numbermenu() {
         }
        cout << endl;
         }
+        }
           
         else if(choice == 7) {
             int num;
@@ -561,6 +562,7 @@ void numbermenu() {
            cout << num;
           }
          cout << endl;
+        }
         }
           
         else if(choice == 8) {
