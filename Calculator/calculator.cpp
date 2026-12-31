@@ -70,23 +70,27 @@ void basicmenu() {
           }
 
         else if(choice == 4) {
-          double num, div;
-       string input;
-       cout << "Enter numbers (enter = to stop):\n";
-       cin >> div;
-       while(cin >> input) {
-      if(input == "=") {
-        break;
-      }
-       num = stod(input);
-      if(num == 0) {
-         cout << "Division by zero is not allowed!\n";
-         break;
-       }
-       div /= num;
-       }
-      cout << "Result = " << div << endl;
+         double num, div;
+         string input;
+         bool error = false;
+         cout << "Enter numbers (enter = to stop):\n";
+         cin >> div;
+         while(cin >> input) {
+            if(input == "=") {
+              break;
+            }
+          num = stod(input);
+          if(num == 0) {
+              cout << "Division by zero is not allowed!\n";
+              error = true;
+              break;
+             }
+          div /= num;
         }
+        if(!error) {
+           cout << "Result = " << div << endl;
+        }
+     }
 
         else if(choice == 5) {
           long long a, b;
