@@ -90,7 +90,7 @@ IDE: Visual Studio Code
 
 Clone this repository:
 
-git clone https://github.com/logisa124/CPP--Projects.git
+git https://github.com/logisa124/CPP--Projects.git
 
 Open the project folder in Visual Studio Code.
 
